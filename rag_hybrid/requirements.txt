@@ -1,0 +1,16 @@
+# Core libraries for data handling and orchestration
+pandas
+langchain
+langchain-groq
+langchain-core
+langchain-community
+python-dotenv
+scikit-learn
+streamlit
+
+# For the VectorDB (Semantic Search) component
+sentence-transformers
+faiss-cpu
+
+# For the Knowledge Graph (Structured Search) component
+neo4j

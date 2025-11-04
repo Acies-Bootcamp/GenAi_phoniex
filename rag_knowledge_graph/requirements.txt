@@ -1,0 +1,8 @@
+pandas
+langchain
+langchain-groq
+sentence-transformers
+python-dotenv
+scikit-learn
+streamlit
+neo4j
